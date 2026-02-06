@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Estimation Agent</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⏰ Time Estimation Agent</h1>
+            <p>Enter a task description to get an estimated duration</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <label for="taskInput">Describe your task:</label>
+                <textarea
+                    id="taskInput"
+                    placeholder="e.g., Write a 10-page report, Clean the house, Prepare dinner for 4 people..."
+                    rows="4"
+                ></textarea>
+
+                <button id="estimateBtn" disabled>Estimate Time</button>
+            </div>
+
+            <div class="result-section">
+                <h2>Estimation Result</h2>
+                <div id="resultContainer">
+                    <div id="resultPlaceholder">
+                        Your time estimation will appear here...
+                    </div>
+                    <div id="resultContent" style="display: none;">
+                        <div id="estimatedTime"></div>
+                        <div id="explanation"></div>
+                    </div>
+                </div>
+
+                <div id="loadingSpinner" class="spinner" style="display: none;"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with ❤️ using Google Gemini AI</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
